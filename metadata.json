@@ -1,0 +1,5 @@
+{
+  "name": "MediTrack Pro",
+  "description": "A comprehensive patient management and hospital visit tracker with a spreadsheet-like interface. Manage multiple hospitals, track patient visits, diagnoses, and follow-ups efficiently.",
+  "requestFramePermissions": []
+}
